@@ -1,4 +1,4 @@
-Un libro de guardia digital se podría llevar un libro de guardia de forma digital:
+Un libro de guardia físico, se podría llevar un libro de guardia de forma digital:
 
 ## Registro digital de novedades
 
