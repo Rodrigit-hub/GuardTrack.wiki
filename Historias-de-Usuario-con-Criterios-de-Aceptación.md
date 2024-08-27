@@ -76,4 +76,4 @@
   - Los informes son claros y detallan la actividad de seguridad en un rango de fechas seleccionado.
   - El cliente puede descargar los informes en formatos PDF o Excel.
 
-### Las historias de usuario relevantes para la arquitectura son: Nro.1, Nro.2, Nro.3, Nro.4 y Nro.5
+### 5. Las historias de usuario relevantes para la arquitectura son: Nro.1, Nro.2, Nro.3, Nro.4 y Nro.5
