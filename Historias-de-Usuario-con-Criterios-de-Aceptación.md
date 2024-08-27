@@ -8,7 +8,7 @@
   **Criterios de Aceptación**:
   - El guardia puede registrar una novedad con la fecha y hora actuales.
   - El registro debe incluir un campo para la descripción de la novedad.
-  - Las novedades se almacenan en la base de datos y son accesibles para revisión posterior.
+  - Las novedades deben ser accesibles para revisión posterior.
 
 - **Historia de Usuario 2**: 
   - **Como** guardia de seguridad,
