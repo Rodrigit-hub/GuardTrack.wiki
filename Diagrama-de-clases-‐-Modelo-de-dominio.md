@@ -1,0 +1,1 @@
+![Diagrama de clases](https://github.com/Rodrigit-hub/GuardTrack/issues/1#issuecomment-2316229194)
