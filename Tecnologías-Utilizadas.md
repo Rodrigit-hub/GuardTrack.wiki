@@ -20,7 +20,7 @@
 * Django REST _version_ **3.15**
 * React _version_ **18.3**
 * Material UI _version_ **0.20.2**
-* Postgres _version_ **16**
+* PostgreSQL _version_ **16**
 
 
 
