@@ -13,6 +13,15 @@
 ## Bases de datos:
 * [PostgreSQL](https://www.postgresql.org/): Base de datos relacional robusta y confiable, con soporte para consultas complejas y transacciones ACID.
 
+## Versiones:
+* Node _version_ **20.17**
+* Paython _version_ **3.10**
+* Django _version_ **5.1**
+* Django REST _version_ **3.15**
+* React _version_ **18.3**
+* Material UI _version_ **0.20.2**
+* Postgres _version_ **16**
+
 
 
 
