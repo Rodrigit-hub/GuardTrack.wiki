@@ -30,8 +30,6 @@ RESTful, que significa "Representational State Transfer", es un estilo arquitect
 
 6. **Facilidad de Pruebas**: La naturaleza uniforme de las API RESTful facilita la creación de pruebas automatizadas, lo que puede mejorar la calidad del software.
 
-En resumen, la adopción de un enfoque RESTful en el desarrollo de GuardTrack no solo mejora la arquitectura del sistema, sino que también aporta beneficios significativos en términos de escalabilidad, interoperabilidad y eficiencia.
-
 Citations:
 [1] https://dzone.com/refcardz/rest-foundations-restful
 [2] https://www.geeksforgeeks.org/rest-api-architectural-constraints/
