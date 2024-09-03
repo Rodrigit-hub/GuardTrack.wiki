@@ -2,7 +2,7 @@
 
 ## Lenguajes de programación:
 * [Node.js](https://nodejs.org/): Permite desarrollar aplicaciones web escalables y de alto rendimiento utilizando [JavaScript](https://developer.mozilla.org/es/docs/Web/JavaScript) en el servidor.
-* [Paython](https://www.python.org/): Lenguaje de programación versátil y fácil de aprender, ideal para desarrollar APIs y scripts de automatización.
+* [Python](https://www.python.org/): Lenguaje de programación versátil y fácil de aprender, ideal para desarrollar APIs y scripts de automatización.
 
 ## Frameworks y librerías:
 * [Django](https://www.djangoproject.com/): Framework web de alto nivel para Python que fomenta el desarrollo rápido y el diseño limpio y pragmático. Respeta el patrón de diseño conocido como modelo–vista–controlador (MVC).
